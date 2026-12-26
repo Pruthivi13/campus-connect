@@ -1,11 +1,19 @@
 [
     {
+        "text": "Programme for 1st Semester End-Semester Examination, January 2027",
+        "date": "2026-12-24",
+        "type": "academic",
+        "link": "https://www.soa.ac.in/iter-news-and-events/2026/12/24/programme-for-btech-7th-semester-end-semester-examination-january-2027-2xehw-em7f8-y2mg4",
+        "isNew": true,
+        "id": 1
+    },
+    {
         "text": "Programme for 3rd Semester End-Semester Examination, January 2027",
         "date": "2026-12-24",
         "type": "academic",
         "link": "https://www.soa.ac.in/iter-news-and-events/2026/12/24/programme-for-btech-7th-semester-end-semester-examination-january-2027-2xehw-em7f8",
         "isNew": true,
-        "id": 1
+        "id": 2
     },
     {
         "text": "Programme for 5th Semester End-Semester Examination, January 2027",
@@ -13,21 +21,13 @@
         "type": "academic",
         "link": "https://www.soa.ac.in/iter-news-and-events/2026/12/24/programme-for-btech-7th-semester-end-semester-examination-january-2027-2xehw",
         "isNew": true,
-        "id": 2
+        "id": 3
     },
     {
         "text": "Programme for B.Tech. 7th Semester End-Semester Examination, January 2027",
         "date": "2026-12-24",
         "type": "academic",
         "link": "https://www.soa.ac.in/iter-news-and-events/2026/12/24/programme-for-btech-7th-semester-end-semester-examination-january-2027",
-        "isNew": true,
-        "id": 3
-    },
-    {
-        "text": "Programme for 1st Semester End-Semester Examination, January 2027",
-        "date": "2026-12-24",
-        "type": "academic",
-        "link": "https://www.soa.ac.in/iter-news-and-events/2026/12/24/programme-for-btech-7th-semester-end-semester-examination-january-2027-2xehw-em7f8-y2mg4",
         "isNew": true,
         "id": 4
     },
